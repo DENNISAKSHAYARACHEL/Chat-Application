@@ -1,0 +1,99 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 400px;
+  margin: 3rem auto;
+  background-color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+button {
+  margin: 0.5rem;
+  padding: 10px 16px;
+  background-color: #4e9af1;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #3a84d6;
+}
+
+h1 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  background-color: #e9f2ff;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 8px;
+}
+.chat-container {
+  height: 300px;
+  overflow-y: auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: #fefefe;
+  border-radius: 8px;
+}
+
+.message-row {
+  display: flex;
+  margin-bottom: 8px;
+}
+
+.message-bubble {
+  padding: 10px 15px;
+  border-radius: 18px;
+  max-width: 60%;
+  word-wrap: break-word;
+  font-size: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.my-message {
+  justify-content: flex-end;
+}
+
+.my-message .message-bubble {
+  background-color: #dcf8c6; /* WhatsApp green */
+  align-self: flex-end;
+}
+
+.their-message {
+  justify-content: flex-start;
+}
+
+.their-message .message-bubble {
+  background-color: #f1f0f0; /* Light gray */
+  align-self: flex-start;
+}  
